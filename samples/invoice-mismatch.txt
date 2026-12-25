@@ -1,0 +1,9 @@
+Lakeside Office Supply (fictional)
+Purchase order: PO-1001
+Invoice: LOS-2042
+Total: 2500.00
+
+SKU | description | qty | price
+PAP-A4 | A4 copy paper, box | 80 | 22.50
+TON-BLK | Black toner cartridge | 10 | 59.00
+CAB-HDMI | HDMI cable, 2 m | 5 | 6.00
