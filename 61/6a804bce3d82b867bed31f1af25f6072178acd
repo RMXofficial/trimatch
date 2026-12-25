@@ -1,0 +1,173 @@
+tests/TriMatch.Tests/ApiFactory.cs
+  s_5e10eaa7830148::t_553c295a05be01 1-83
+web/src/app/shared/status-badge.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-23
+web/src/app/app.config.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-12
+  s_5e10eaa7830148::t_f9d0eef5f10e72 13
+src/TriMatch.Api/appsettings.json
+  s_5e10eaa7830148::t_553c295a05be01 9
+  s_5e10eaa7830148::t_44442c33ade29d 1-4,7-8,13
+  s_5e10eaa7830148::t_3804d62f2d03a2 5-6,10-12
+src/TriMatch.Api/Data/Migrations/20261225163335_OpenLiabilitiesProcedure.cs
+  s_5e10eaa7830148::t_d57fa35a16d33d 1-73
+web/src/app/shared/load-state.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-22
+web/src/main.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 3-5
+  s_5e10eaa7830148::t_d04f331cb9d0bc 1-2
+web/src/app/app.routes.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 2-43
+  s_5e10eaa7830148::t_8f69da3ab5322e 1
+src/TriMatch.Api/TriMatch.Api.csproj
+  s_5e10eaa7830148::t_44442c33ade29d 1-23
+tests/TriMatch.Tests/MatcherTests.cs
+  s_5e10eaa7830148::t_553c295a05be01 1-113
+docker-compose.yml
+  s_5e10eaa7830148::t_d57fa35a16d33d 1-8,10-23
+  s_5e10eaa7830148::t_893f320566495d 9
+src/TriMatch.Api/Properties/launchSettings.json
+  s_5e10eaa7830148::t_44442c33ade29d 2,6-11
+  s_5e10eaa7830148::t_d024abab35855c 1,3-5
+src/TriMatch.Api/Data/Migrations/20261225163335_OpenLiabilitiesProcedure.Designer.cs
+  s_5e10eaa7830148::t_d57fa35a16d33d 1-459
+web/src/index.html
+  s_5e10eaa7830148::t_9d8dafd66a719a 3-12
+  s_5e10eaa7830148::t_223b4d50c9f186 1-2,13
+samples/invoice-match.txt
+  s_5e10eaa7830148::t_d57fa35a16d33d 1-8
+tests/TriMatch.Tests/ApiTests.cs
+  s_5e10eaa7830148::t_553c295a05be01 1-284
+web/proxy.conf.json
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-6
+web/src/styles.scss
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-350
+web/src/app/pages/order-detail.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-123
+web/src/app/pages/order-new.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-117
+web/src/app/pages/invoices.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-81
+web/src/app/pages/invoice-detail.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-191,195-197
+  s_5e10eaa7830148::t_05d409138c917e 192-194
+.config/dotnet-tools.json
+  s_5e10eaa7830148::t_44442c33ade29d 1-13
+web/src/app/pages/liabilities.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-65
+src/TriMatch.Api/Services/InvoiceExtractor.cs
+  s_5e10eaa7830148::t_af278718d63b01 1-66,68-107
+  s_5e10eaa7830148::t_6a2f1d908a5657 67
+src/TriMatch.Api/Data/AppDbContext.cs
+  s_5e10eaa7830148::t_d57fa35a16d33d 27-32
+  s_5e10eaa7830148::t_bdc501f91e48de 1-26,33-66
+web/angular.json
+  s_5e10eaa7830148::t_9d8dafd66a719a 22,70-73
+  s_5e10eaa7830148::t_adaadc1e1d4355 1-21,23-69,74-81
+samples/invoice-mismatch.txt
+  s_5e10eaa7830148::t_d57fa35a16d33d 1-9
+TriMatch.sln
+  s_5e10eaa7830148::t_44442c33ade29d 1-69
+src/TriMatch.Api/Contracts.cs
+  s_5e10eaa7830148::t_7c037c343e83bf 2-71
+  s_5e10eaa7830148::t_71646e01116fe5 1
+src/TriMatch.Domain/TriMatch.Domain.csproj
+  s_5e10eaa7830148::t_44442c33ade29d 1-9
+web/src/app/core/auth.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-57
+web/src/app/pages/login.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-70
+web/src/app/pages/orders.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-60
+web/src/app/core/models.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-103
+src/TriMatch.Api/Data/Migrations/20261225163333_InitialCreate.Designer.cs
+  s_5e10eaa7830148::t_d57fa35a16d33d 1-459
+src/TriMatch.Api/Services/RuleInvoiceParser.cs
+  s_5e10eaa7830148::t_1f103793de2ee1 29,32-34
+  s_5e10eaa7830148::t_af278718d63b01 1-28,30-31,35-52
+src/TriMatch.Api/Data/Migrations/AppDbContextModelSnapshot.cs
+  s_5e10eaa7830148::t_d57fa35a16d33d 95,125,160,243,334
+  s_5e10eaa7830148::t_e1e005c5588271 1-94,96-124,126-159,161-242,244-333,335-456
+src/TriMatch.Domain/Entities.cs
+  s_5e10eaa7830148::t_533cec08f63afc 21-22
+  s_5e10eaa7830148::t_26d75559eaa50e 1-20,23-117
+README.md
+  s_5e10eaa7830148::t_15d1721f2db3e4 1-62
+web/README.md
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-14
+tests/TriMatch.Tests/TriMatch.Tests.csproj
+  s_5e10eaa7830148::t_44442c33ade29d 1-14,19-30
+  s_5e10eaa7830148::t_553c295a05be01 15-18
+web/src/app/core/problem.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-38
+.env.example
+  s_5e10eaa7830148::t_d57fa35a16d33d 1-11
+web/src/app/app.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-36
+  s_5e10eaa7830148::t_cadbd5a805fff3 37
+web/src/app/pages/invoice-new.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-181
+src/TriMatch.Api/Data/Migrations/20261225163333_InitialCreate.cs
+  s_5e10eaa7830148::t_d57fa35a16d33d 1-343
+web/src/app/shared/error-box.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-17
+web/src/app/pages/pages.spec.ts
+  s_5e10eaa7830148::t_9d8dafd66a719a 1-107
+LICENSE
+  s_5e10eaa7830148::t_15d1721f2db3e4 1-21
+.gitignore
+  s_5e10eaa7830148::t_2b45ae66018b37 1-9
+src/TriMatch.Api/Controllers/AuthController.cs
+  s_5e10eaa7830148::t_908987c4073222 1-32
+src/TriMatch.Api/Controllers/CatalogController.cs
+  s_5e10eaa7830148::t_f4c1bbaba75386 1-17
+src/TriMatch.Api/Controllers/InvoicesController.cs
+  s_5e10eaa7830148::t_8af480e4060bde 1-172
+src/TriMatch.Api/Controllers/PurchaseOrdersController.cs
+  s_5e10eaa7830148::t_ec0b61c5fbfbbe 1-106
+src/TriMatch.Api/Controllers/ReportsController.cs
+  s_5e10eaa7830148::t_6dd7d29fb6e8d3 1-13
+src/TriMatch.Api/Data/Seeder.cs
+  s_5e10eaa7830148::t_fa535b5dd18727 1-68
+src/TriMatch.Api/Program.cs
+  s_5e10eaa7830148::t_96221f0de69ab4 1-64
+src/TriMatch.Api/Services/InvoiceMatching.cs
+  s_5e10eaa7830148::t_4469f8b86c3f63 1-29
+src/TriMatch.Api/Services/Orders.cs
+  s_5e10eaa7830148::t_ed1f5299647dfe 1-26
+src/TriMatch.Domain/Matcher.cs
+  s_5e10eaa7830148::t_853acd94a9826a 1-66
+web/.editorconfig
+  s_5e10eaa7830148::t_c41148795cae22 1-17
+web/.gitignore
+  s_5e10eaa7830148::t_cd674c517e1964 1-44
+web/.prettierrc
+  s_5e10eaa7830148::t_d782215ff490fc 1-12
+web/package-lock.json
+  s_5e10eaa7830148::t_5b7d1099df304b 1-7692
+web/package.json
+  s_5e10eaa7830148::t_94f44106abc28d 1-32
+web/tsconfig.app.json
+  s_5e10eaa7830148::t_361793e8597b3b 1-14
+web/tsconfig.json
+  s_5e10eaa7830148::t_a5ade0591e4fdd 1-31
+web/tsconfig.spec.json
+  s_5e10eaa7830148::t_824dc59af4ba8f 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "616a804bce3d82b867bed31f1af25f6072178acd",
+  "prompts": {},
+  "sessions": {
+    "s_5e10eaa7830148": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "a0dcc83e-13b2-41e0-b596-131e61667cc2",
+        "model": "claude-sonnet-5-6"
+      },
+      "human_author": "Boris Gosevski <boris.goshevski@vista-point.io>"
+    }
+  }
+}
